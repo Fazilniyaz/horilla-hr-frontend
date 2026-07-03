@@ -1,0 +1,16 @@
+export const EMPLOYEES = [
+  { id: 1, badge: "PEP01", name: "Adam Luis", email: "adam.luis@horilla.com", phone: "+1 415 555 0132", dob: "1990-04-12", gender: "Male", department: "Sales", job: "Sales Manager", shift: "Regular Shift", worktype: "Work From Office", status: "Active" },
+  { id: 2, badge: "PEP02", name: "Sophia Turner", email: "sophia.turner@horilla.com", phone: "+1 415 555 0155", dob: "1992-09-23", gender: "Female", department: "Human Resource", job: "HR Manager", shift: "Regular Shift", worktype: "Work From Office", status: "Active" },
+  { id: 3, badge: "PEP03", name: "Liam Johnson", email: "liam.johnson@horilla.com", phone: "+44 20 7946 0102", dob: "1988-01-05", gender: "Male", department: "Finance", job: "Accountant", shift: "Night Shift", worktype: "Remote", status: "Active" },
+  { id: 4, badge: "PEP04", name: "Emma Watson", email: "emma.watson@horilla.com", phone: "+61 2 5550 1234", dob: "1995-07-19", gender: "Female", department: "Marketing", job: "Content Strategist", shift: "Regular Shift", worktype: "Hybrid", status: "Active" },
+  { id: 5, badge: "PEP05", name: "Noah Davis", email: "noah.davis@horilla.com", phone: "+1 312 555 0198", dob: "1991-11-30", gender: "Male", department: "IT", job: "Software Engineer", shift: "Regular Shift", worktype: "Remote", status: "Active" },
+  { id: 6, badge: "PEP06", name: "Olivia Brown", email: "olivia.brown@horilla.com", phone: "+1 646 555 0177", dob: "1993-03-14", gender: "Female", department: "IT", job: "UI/UX Designer", shift: "Regular Shift", worktype: "Work From Office", status: "Active" },
+  { id: 7, badge: "PEP07", name: "William Garcia", email: "william.garcia@horilla.com", phone: "+34 91 555 0143", dob: "1987-06-08", gender: "Male", department: "Operations", job: "Operations Lead", shift: "Regular Shift", worktype: "Work From Office", status: "Active" },
+  { id: 8, badge: "PEP08", name: "Ava Martinez", email: "ava.martinez@horilla.com", phone: "+1 305 555 0166", dob: "1996-12-02", gender: "Female", department: "Sales", job: "Sales Executive", shift: "Regular Shift", worktype: "Hybrid", status: "Active" },
+  { id: 9, badge: "PEP09", name: "James Wilson", email: "james.wilson@horilla.com", phone: "+1 702 555 0119", dob: "1989-08-27", gender: "Male", department: "IT", job: "DevOps Engineer", shift: "Night Shift", worktype: "Remote", status: "Active" },
+  { id: 10, badge: "PEP10", name: "Isabella Moore", email: "isabella.moore@horilla.com", phone: "+49 30 5550 0188", dob: "1994-05-16", gender: "Female", department: "Human Resource", job: "Recruiter", shift: "Regular Shift", worktype: "Work From Office", status: "Active" },
+  { id: 11, badge: "PEP11", name: "Benjamin Lee", email: "benjamin.lee@horilla.com", phone: "+65 6555 0123", dob: "1990-10-09", gender: "Male", department: "Finance", job: "Financial Analyst", shift: "Regular Shift", worktype: "Hybrid", status: "Inactive" },
+  { id: 12, badge: "PEP12", name: "Mia Taylor", email: "mia.taylor@horilla.com", phone: "+1 415 555 0201", dob: "1997-02-21", gender: "Female", department: "Marketing", job: "Digital Marketer", shift: "Regular Shift", worktype: "Remote", status: "Active" },
+];
+
+export const DEPARTMENTS = ["Sales", "Human Resource", "Finance", "Marketing", "IT", "Operations"];
